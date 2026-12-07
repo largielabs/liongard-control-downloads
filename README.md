@@ -2,7 +2,7 @@
 
 Windows pilot: native inventory review, recurring review policies and reviewed bulk management.
 
-[Download the app, guide and checksums](../../releases/tag/v1.10.0).
+[Download the app, guide and checksums](https://github.com/largielabs/liongard-control-downloads/releases/tag/v1.10.0).
 
 Use your own Liongard API key. Leave Remember credentials unchecked for memory-only use. No supplied development key, saved connection, customer inventory or local journal is included.
 
